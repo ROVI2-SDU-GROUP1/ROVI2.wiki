@@ -10,7 +10,7 @@ Catch the ball with some kind of net/device. This will need some constraints in 
 ### Kalman filter
 ### Calibration
 Either use MATLAB / ROS / OpenCV
-### stereo vision
+### Stereo vision
 Use both bumblebee cameras and asus camera.
 ### Image detection
 Blob detection of the ball
