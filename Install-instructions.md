@@ -1,5 +1,3 @@
-# Install notes
-
 ## Stereo camera(Primesense)
 ### Install
 #### Ubuntu/Debian
