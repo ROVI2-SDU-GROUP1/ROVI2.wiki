@@ -14,3 +14,6 @@ Either use MATLAB / ROS / OpenCV
 Use both bumblebee cameras and asus camera.
 ### Image detection
 Blob detection of the ball
+
+# Stuff
+"ArUco" used for pose estimation and calibration (shown by Anders)
