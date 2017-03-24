@@ -3,6 +3,9 @@ We use CAROS as a submodule, so remember to clone with --recursive
 
 `git clone --recursive https://github.com/ROVI2-SDU-GROUP1/ROVI2.git`
 
+If you have already cloned the repo without submodules, fetch them with
+`git submodule update --init --recursive`
+
 ## Stereo camera(Primesense)
 ### Install
 #### Ubuntu/Debian
