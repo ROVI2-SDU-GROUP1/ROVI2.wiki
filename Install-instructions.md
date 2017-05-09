@@ -11,6 +11,7 @@ If you have already cloned the repo without submodules, fetch them with
 
 `git submodule update --init --recursive`
 
+# ROS
 ## Stereo camera(Primesense)
 ### Install
 #### Ubuntu/Debian
@@ -28,17 +29,22 @@ On Arch, you need to source /opt/ros/kinetic/setup.sh before using ros commands.
 roslaunch openni2_launch openni2.launch	
 ```
 
-# ROS
 ## Start bumblebee node on PC
+### Install
+```sh
+sudo apt-get install ros-kinetic-pointgrey-camera-driver
+```
+
+### Usage:
 ```sh
 roslaunch pointgrey_camera_driver bumblebee.launch
 ```
 
-## Connect to remote ROS core
+### Connect to remote ROS core
 ```
 export ROS_MASTER_URI=http://192.168.100.53:11311
 ```
-## Listen on some interface
+### Listen on some interface
 ```
 export ROS_IP=192.168.100.10
 ```
